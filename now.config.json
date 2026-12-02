@@ -1,0 +1,6 @@
+{
+    "scope": "x_2209400_report_a",
+    "scopeId": "f9917a1f93f053d03b593aaefaba10df",
+    "name": "Report a Safety Issue",
+    "tsconfigPath": "./src/server/tsconfig.json"
+}
